@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+    <meta charset="UTF-8">
+    <title>Profils</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>LearnTrack</h2>
+        <ul>
+            <li><a href="index.html">Sākumlapa</a></li>
+            <li><a href="profile.html">Profils</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="cards">
+    <div class="card">
+        <h3>Lietotāja profils</h3>
+        <p>Vārds: Anna</p>
+        <p>Loma: Skolniece</p>
+        <p>E-pasts: anna@example.com</p>
+    </div>
+</section>
+
+</body>
+</html>

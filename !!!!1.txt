@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+    <meta charset="UTF-8">
+    <title>Kalendārs</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>LearnTrack</h2>
+        <ul>
+            <li><a href="index.html">Sākumlapa</a></li>
+            <li><a href="calendar.html">Kalendārs</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="cards">
+    <div class="card">
+        <h3>Nākamie termiņi</h3>
+        <p>📅 27. aprīlis – Vēstures eseja</p>
+        <p>📅 30. aprīlis – Bioloģijas projekts</p>
+    </div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+    <meta charset="UTF-8">
+    <title>Uzdevumi</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>LearnTrack</h2>
+        <ul>
+            <li><a href="index.html">Sākumlapa</a></li>
+            <li><a href="tasks.html">Uzdevumi</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="cards">
+    <div class="card">
+        <h3>Mani uzdevumi</h3>
+
+        <div class="task">
+            <span id="t1">Matemātika – Algebra</span>
+            <button onclick="done('t1')">Pabeigts</button>
+        </div>
+
+        <div class="task">
+            <span id="t2">Vēsture – Eseja</span>
+            <button onclick="done('t2')">Pabeigts</button>
+        </div>
+    </div>
+</section>
+
+</body>
+</html>
